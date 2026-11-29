@@ -2,7 +2,10 @@
 
 Say what you want done. Werker builds the agents and the workflow for
 it, then runs them in a sandbox where they can run code and produce
-files.
+files. It also orchestrates factories: a saved team of agents with a
+lead and specialists, who you talk to in a room.
+
+Source: [werker-ai/werker](https://github.com/werker-ai/werker) (MIT).
 
 ## How a run goes
 
@@ -25,6 +28,8 @@ hardened for public deployment.
 Works today:
 
 - Agents and workflows built from a description
+- Factories: teams with a lead and specialists, rooms where they ask
+  each other, and an inbox for what waits on you
 - Runs that resume after a crash without redoing finished steps
 - A sandbox per run, with keys kept outside it
 - Schedules: every hour, day or week
@@ -40,6 +45,7 @@ Not built yet:
 
 ## Planned
 
-- Open source under the MIT licence, self-hosting first. The source
-  is not published yet.
+- Self-hosting first, then hosted offerings.
 - A public site at werker.cloud. It is not live yet.
+- Open work is tracked in
+  [issues](https://github.com/werker-ai/werker/issues).
